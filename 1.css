@@ -1,0 +1,89 @@
+body {
+  margin: 0%;
+}
+h1 {
+    text-align: center;
+    font-size: 40px;
+}
+h2{
+    text-align: center;
+}
+img {
+    width: 400px;
+    height: 250px;
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    padding: none;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.7);
+    border-radius: 10px;
+    cursor: pointer;
+}
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.9);
+}
+nav {
+    text-align: center;
+}
+button {
+    color: white;
+    background-color: #28a745;
+    border: none;
+    border-radius: 15px;
+    padding: 10px;
+    cursor: pointer;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+button:hover {
+    background-color: #218838;
+}
+td {
+    padding: 20px;
+}
+#footer {
+  background-color: grey;
+  width: auto;
+  height: auto;
+  margin-left: auto;
+  margin-right: auto;
+  text-align: center;
+  padding-top: 25px;
+  padding-bottom: 25px;
+}
+.abay {
+    padding-left: auto;
+    padding-right: 200px;
+    padding-bottom: 10px;
+    padding-top: 10px;
+}
+#abay1 {
+    padding: 10px;
+    background-color: aqua;
+}
+a {
+    text-decoration: none;
+    color: white;
+}
+.awal {
+    background-color: grey;
+    overflow: hidden;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.awal a {
+    padding: 14px 20px;
+    font-size: 20px;
+    color: black;
+}
+.awal a:hover {
+   background-color: aqua; 
+}
+.active {
+    background-color: aqua;
+}
+
+
